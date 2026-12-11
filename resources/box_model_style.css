@@ -1,0 +1,42 @@
+/*
+  white: #FFFFFF
+Brown: #6B1100 accent 1
+Green: #006B44 accent 2
+ */
+h1 {
+  color: #6B1100;
+}
+h1 {
+  text-align: center;
+}
+
+th, td {
+  border: 2px solid #006b44;
+  padding: 10px;
+}
+table {
+  border-collapse: collapse;
+
+}
+a {
+  color: #6B1100;
+  font-weight: bold;
+  text-decoration: none;
+}
+a:hover {
+  color: #006b44;
+}
+.text-content {
+  background-color: #6B1100;
+  color: white;
+  width: 500px;
+  padding: 20px;
+  border: 4px dashed #006B44;
+}
+div {
+  background-color: #6B1100;
+  width: 646px;
+  padding: 20px;
+  border: 5px double #006B44;
+  margin: 20px;
+}
